@@ -1,0 +1,44 @@
+https://chatgpt.com/share/69941410-ff2c-8012-89aa-c0d5914d7813
+
+> npx
+> create-vite myapp-skool
+
+|
+o  Select a framework:
+|  React
+|
+o  Select a variant:
+|  TypeScript + React Compiler
+|
+o  Use Vite 8 beta (Experimental)?:
+|  No
+|
+o  Install with npm and start now?
+|  Yes
+|
+o  Scaffolding project in D:\Projects\myapp-skool...
+|
+o  Installing dependencies with npm...
+
+added 178 packages, and audited 179 packages in 19s
+
+46 packages are looking for funding
+  run `npm fund` for details 
+
+
+npm install react-router-dom
+npm install @reduxjs/toolkit react-redux
+npm install axios
+npm install react-hot-toast
+npm install clsx
+
+//create folder  with cmd
+mkdir src\app src\types src\routes src\services src\hooks src\utils src\components\common
+ src\components\layout src\components\feedback src\components\error 
+src\features\auth src\features\admin src\features\manager src\features\user
+
+//create files with cmd
+type nul > src\app\store.ts & type nul > src\app\hooks.ts & type nul > 
+src\types\auth.types.ts & type nul > src\types\api.types.ts & type nul >
+ src\routes\AppRoutes.tsx & type nul > src\routes\ProtectedRoute.tsx & type nul >
+ src\routes\RoleBasedRoute.tsx & type nul > src\services\axiosInstance.ts
